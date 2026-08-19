@@ -1,0 +1,16 @@
+LOTOFÁCIL - GRUPO 20 CAMPEÃO - V2
+
+SUBA TODOS ESTES ITENS PARA A RAIZ DO REPOSITÓRIO:
+
+app
+blacktest
+build.gradle.kts
+gradle.properties
+RELATORIO_TESTES_V1.1.txt
+LEIA_PRIMEIRO.txt
+settings.gradle.kts
+
+IMPORTANTE:
+O workflow fica separado em .github/workflows/main.yml
+
+Esta V2 corrige o erro de AndroidX mostrado no GitHub Actions.

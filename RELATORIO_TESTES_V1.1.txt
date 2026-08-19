@@ -1,0 +1,16 @@
+LOTOFÁCIL GRUPO 20 CAMPEÃO - TESTES V1.1
+
+Correção principal:
+O build anterior falhou em :app:checkDebugAarMetadata porque havia dependência AndroidX
+sem android.useAndroidX habilitado.
+
+Nesta versão:
+- gradle.properties foi adicionado com android.useAndroidX=true.
+- androidx.core:core-ktx foi removido porque não é necessário.
+- A tela usa apenas classes nativas do Android SDK.
+- applicationId: com.lotofacil.grupo20campeao
+- compileSdk 35
+- minSdk 24
+- targetSdk 35
+- Java 17
+- AGP 8.6.1
